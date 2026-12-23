@@ -1,0 +1,12 @@
+{
+  "prefixes": [
+    "vehicle_Name",
+    "vehicle_name",
+    "Vehicle_Name"
+  ],
+  "keys": [
+    "vehicle_NameAEGS_Avenger_Titan",
+    "vehicle_NameDRAK_Cutlass_Black",
+    "vehicle_NameORIG_300i"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "weapons": [
+    {
+      "key": "item_NameBEHR_LaserCannon_S4",
+      "descKey": "item_DescBEHR_LaserCannon_S4",
+      "size": 4, "damage": "Laser", "dps": 612, "velocity": 1480
+    },
+    {
+      "key": "item_NameKLWE_MassDriver_S3",
+      "descKey": "item_DescKLWE_MassDriver_S3",
+      "size": 3, "damage": "Ballistic", "dps": 488, "velocity": 1320
+    },
+    {
+      "key": "item_NameAMRS_LaserRepeater_S2",
+      "descKey": "item_DescAMRS_LaserRepeater_S2",
+      "size": 2, "damage": "Laser", "dps": 274, "velocity": 1390
+    },
+    {
+      "key": "item_NameKRIG_DistortionScatter_S1",
+      "descKey": "item_DescKRIG_DistortionScatter_S1",
+      "size": 1, "damage": "Distortion", "dps": 96, "velocity": 980
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "missiles": [
+    { "key": "item_NameMISL_S02_Arrow_EM", "seeker": "EM" },
+    { "key": "item_NameMISL_S01_Pioneer_IR", "seeker": "IR" },
+    { "key": "item_NameMISL_S03_Tempest_CS", "seeker": "CS" }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "items": [
+    {
+      "descKey": "item_Desc_food_cruz_01",
+      "hunger": "+18%",
+      "hydration": "+4%"
+    },
+    {
+      "descKey": "item_Desc_food_burrito_01",
+      "hunger": "+22%",
+      "hydration": "+2%"
+    },
+    {
+      "descKey": "item_Desc_drink_water_01",
+      "hunger": "+0%",
+      "hydration": "+25%"
+    },
+    {
+      "descKey": "item_Desc_drink_cruz_01",
+      "hunger": "+3%",
+      "hydration": "+16%"
+    },
+    {
+      "descKey": "item_Desc_medpen_hemozal",
+      "treats": "T1 injuries"
+    },
+    {
+      "descKey": "item_Desc_medpen_oxypen",
+      "treats": "T2 injuries"
+    },
+    {
+      "descKey": "item_Desc_medpen_corticopen",
+      "treats": "T3 injuries"
+    }
+  ]
+}

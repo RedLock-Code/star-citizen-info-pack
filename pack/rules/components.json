@@ -1,0 +1,98 @@
+{
+  "components": [
+    {
+      "key": "item_NamePOWR_JUST_S01_Fortitude",
+      "descKey": "item_DescPOWR_JUST_S01_Fortitude",
+      "size": 1, "class": "Mil", "grade": "A", "code": "FR-66",
+      "kind": "power",
+      "stats": { "output": "18 pwr" }
+    },
+    {
+      "key": "item_NamePOWR_ACOM_S01_StarHeart",
+      "descKey": "item_DescPOWR_ACOM_S01_StarHeart",
+      "size": 1, "class": "Civ", "grade": "A",
+      "kind": "power",
+      "stats": { "output": "16 pwr" }
+    },
+    {
+      "key": "item_NamePOWR_LPLT_S02_Ginzel",
+      "descKey": "item_DescPOWR_LPLT_S02_Ginzel",
+      "size": 2, "class": "Ind", "grade": "C",
+      "kind": "power",
+      "stats": { "output": "24 pwr" }
+    },
+    {
+      "key": "item_NameSHLD_GODI_S01_FR66",
+      "descKey": "item_DescSHLD_GODI_S01_FR66",
+      "size": 1, "class": "Mil", "grade": "A", "code": "FR-66",
+      "kind": "shield",
+      "stats": { "hp": "4,200", "regen": "420" }
+    },
+    {
+      "key": "item_NameSHLD_SECO_S02_Sukoran",
+      "descKey": "item_DescSHLD_SECO_S02_Sukoran",
+      "size": 2, "class": "Civ", "grade": "A",
+      "kind": "shield",
+      "stats": { "hp": "12,800", "regen": "980" }
+    },
+    {
+      "key": "item_NameSHLD_BASL_S03_Barbican",
+      "descKey": "item_DescSHLD_BASL_S03_Barbican",
+      "size": 3, "class": "Ind", "grade": "B",
+      "kind": "shield",
+      "stats": { "hp": "28,000", "regen": "1,450" }
+    },
+    {
+      "key": "item_NameCOOL_JSPN_S01_UltraFlow",
+      "descKey": "item_DescCOOL_JSPN_S01_UltraFlow",
+      "size": 1, "class": "Civ", "grade": "B",
+      "kind": "cooler",
+      "stats": { "cooling": "22/s" }
+    },
+    {
+      "key": "item_NameCOOL_ACOM_S02_SnowBlind",
+      "descKey": "item_DescCOOL_ACOM_S02_SnowBlind",
+      "size": 2, "class": "Mil", "grade": "A",
+      "kind": "cooler",
+      "stats": { "cooling": "41/s" }
+    },
+    {
+      "key": "item_NameQDRV_TARS_S01_Expedition",
+      "descKey": "item_DescQDRV_TARS_S01_Expedition",
+      "size": 1, "class": "Civ", "grade": "B",
+      "kind": "quantum",
+      "stats": { "speed": "168,000 km/s", "rangeClass": "Long-Range" }
+    },
+    {
+      "key": "item_NameQDRV_WETK_S02_XL1",
+      "descKey": "item_DescQDRV_WETK_S02_XL1",
+      "size": 2, "class": "Mil", "grade": "A",
+      "kind": "quantum",
+      "stats": { "speed": "283,000 km/s", "rangeClass": "Fast" }
+    },
+    {
+      "key": "item_NameRADR_CHCO_S01_Chernykh",
+      "descKey": "item_DescRADR_CHCO_S01_Chernykh",
+      "size": 1, "class": "Civ", "grade": "C",
+      "kind": "radar"
+    },
+    {
+      "key": "item_NameRADR_NAVE_S02_SNSR7",
+      "descKey": "item_DescRADR_NAVE_S02_SNSR7",
+      "size": 2, "class": "Mil", "grade": "B",
+      "kind": "radar"
+    },
+    {
+      "key": "item_NameJDRV_TARS_S01_Explorer",
+      "descKey": "item_DescJDRV_TARS_S01_Explorer",
+      "size": 1, "class": "Civ", "grade": "B",
+      "kind": "jump"
+    },
+    {
+      "key": "item_NameJDRV_YORM_S02_Voyager",
+      "descKey": "item_DescJDRV_YORM_S02_Voyager",
+      "size": 2, "class": "Ind", "grade": "C",
+      "kind": "jump"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "8.0.x"
+      - name: Pack builder tests
+        run: PYTHONPATH=pack python -m unittest discover -s pack/tests -v
+      - name: Build sample pack
+        run: python pack/build_pack.py --base pack/fixtures/global.sample.ini --sc-build sample
+      - name: Installer core tests
+        run: dotnet test installer/tests/StarCitizenInfoPack.Core.Tests/StarCitizenInfoPack.Core.Tests.csproj --nologo
+
+  windows-installer:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "8.0.x"
+      - name: Build WPF installer
+        run: dotnet build installer/src/StarCitizenInfoPack.Installer/StarCitizenInfoPack.Installer.csproj -c Release --nologo

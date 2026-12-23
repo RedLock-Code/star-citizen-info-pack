@@ -1,0 +1,157 @@
+{
+  "blueprints": [
+    {
+      "titleKeys": ["BHG_Bounty_HRT_title"],
+      "descKeys": ["BHG_Bounty_HRT_desc"],
+      "shared": false,
+      "rank": "Tracker License",
+      "pool": [
+        "FR-66 Shield",
+        "Fortitude Power Plant",
+        "XL-1 Quantum Drive"
+      ]
+    },
+    {
+      "titleKeys": ["Covalex_HaulCargo_AtoB_title"],
+      "descKeys": ["Covalex_HaulCargo_AtoB_desc"],
+      "shared": true,
+      "rank": "Member",
+      "pool": [
+        "Arrester III Missile Rack",
+        "Omnisky IX Laser Cannon"
+      ]
+    },
+    {
+      "titleKeys": ["Foxwell_Patrol_title"],
+      "descKeys": ["Foxwell_Patrol_desc"],
+      "shared": false,
+      "rank": "Associate",
+      "pool": [
+        "CF-227 Badger Repeater"
+      ]
+    },
+    {
+      "titleKeys": ["Pyro_Ambush_title"],
+      "descKeys": ["Pyro_Ambush_desc"],
+      "shared": false,
+      "rank": "Outlaw",
+      "pool": [
+        "Sledge III Mass Driver"
+      ]
+    },
+    {
+      "titleKeys": ["Eckhart_Outpost_title"],
+      "descKeys": ["Eckhart_Outpost_desc"],
+      "shared": false,
+      "rank": "Contractor",
+      "pool": [
+        "Omnisky XII Cannon"
+      ]
+    }
+  ],
+  "reputation": [
+    {
+      "titleKeys": ["BHG_Bounty_HRT_title"],
+      "descKeys": ["BHG_Bounty_HRT_desc"],
+      "faction": "Bounty Hunters Guild",
+      "amount": 500
+    },
+    {
+      "titleKeys": ["Covalex_HaulCargo_AtoB_title"],
+      "descKeys": ["Covalex_HaulCargo_AtoB_desc"],
+      "faction": "Covalex Shipping",
+      "amount": 150
+    },
+    {
+      "titleKeys": ["BHG_Bounty_VLRT_title"],
+      "descKeys": ["BHG_Bounty_VLRT_desc"],
+      "faction": "Bounty Hunters Guild",
+      "amount": 50
+    },
+    {
+      "titleKeys": ["Pyro_Ambush_title"],
+      "descKeys": ["Pyro_Ambush_desc"],
+      "faction": "Headhunters",
+      "amount": 200
+    },
+    {
+      "titleKeys": ["Eckhart_Outpost_title"],
+      "descKeys": ["Eckhart_Outpost_desc"],
+      "faction": "Eckhart Security",
+      "amount": 500
+    },
+    {
+      "titleKeys": ["Vaughn_Hit_title"],
+      "descKeys": ["Vaughn_Hit_desc"],
+      "faction": "Vaughn",
+      "amount": 300
+    }
+  ],
+  "haulingTitles": [
+    {
+      "key": "Covalex_HaulCargo_AtoB_title",
+      "direct": true,
+      "fromToken": "~mission(Location)",
+      "toToken": "~mission(Destination)"
+    },
+    {
+      "key": "Covalex_HaulCargo_MultiToSingle_title",
+      "direct": false,
+      "label": "Collect",
+      "fromToken": "~mission(Location)",
+      "toToken": "~mission(Destination)"
+    }
+  ],
+  "threats": [
+    {
+      "descKeys": ["BHG_Bounty_HRT_desc"],
+      "hostileShips": 4,
+      "acePilotChance": 15,
+      "cooldownMinutes": 10
+    },
+    {
+      "descKeys": ["BHG_Bounty_VLRT_desc"],
+      "hostileShips": 1,
+      "acePilotChance": 0,
+      "cooldownMinutes": 5
+    }
+  ],
+  "titles": [
+    {
+      "titleKeys": ["Illegal_MonitorHack_title"],
+      "unofficial": true
+    },
+    {
+      "titleKeys": ["Vaughn_Hit_title"],
+      "unofficial": true,
+      "chain_step": 2,
+      "chain_total": 5
+    },
+    {
+      "titleKeys": ["CFP_Briefing_title"],
+      "chain_step": 2
+    },
+    {
+      "titleKeys": ["Eckhart_Outpost_title"],
+      "chain_step": 2,
+      "chain_total": 5
+    }
+  ],
+  "warnings": [
+    {
+      "titleKeys": ["Pyro_RecoverCargo_title"],
+      "descKeys": ["Pyro_RecoverCargo_desc"],
+      "flags": ["pyro", "unmonitored"]
+    },
+    {
+      "titleKeys": ["Illegal_MonitorHack_title"],
+      "descKeys": ["Illegal_MonitorHack_desc"],
+      "flags": ["crimestat"]
+    },
+    {
+      "titleKeys": ["Pyro_Ambush_title"],
+      "descKeys": ["Pyro_Ambush_desc"],
+      "flags": ["pyro", "crimestat"]
+    }
+  ]
+}

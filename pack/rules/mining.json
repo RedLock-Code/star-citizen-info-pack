@@ -1,0 +1,68 @@
+{
+  "ores": [
+    "items_commodities_hephaestanite",
+    "items_commodities_quantanium",
+    "items_commodities_agricium",
+    "items_commodities_bexalite",
+    "items_commodities_taranite",
+    "items_commodities_laranite",
+    "items_commodities_borase",
+    "items_commodities_gold"
+  ],
+  "shortNames": {
+    "Hephaestanite": "Heph",
+    "Quantanium": "Quant",
+    "Agricium": "Agric",
+    "Bexalite": "Bexa",
+    "Taranite": "Tara",
+    "Laranite": "Lara",
+    "Borase": "Bora",
+    "Gold": "Gold"
+  },
+  "hud": {
+    "MineMode_ScanResults_Header": "SCAN",
+    "MineMode_Composition_Header": "ORE MIX",
+    "MineMode_Resistance_Label": "RES",
+    "MineMode_Instability_Label": "UNST",
+    "MineMode_OptimalWindow_Label": "WINDOW",
+    "MineMode_Throttle_Label": "POWER"
+  },
+  "gear": [
+    {
+      "descKey": "item_DescMiningLaser_S1_Helix",
+      "power": "+12%",
+      "instability": "-4%",
+      "resistance": "-6%"
+    },
+    {
+      "descKey": "item_DescMiningLaser_S2_Hofstede",
+      "power": "+8%",
+      "instability": "-2%",
+      "resistance": "-10%"
+    },
+    {
+      "descKey": "item_DescMiningModule_Rieger_C3",
+      "power": "+0%",
+      "instability": "-15%",
+      "resistance": "+5%"
+    },
+    {
+      "descKey": "item_DescMiningModule_Stampede",
+      "power": "+20%",
+      "instability": "+10%",
+      "resistance": "-8%"
+    },
+    {
+      "descKey": "item_DescMiningGadget_Sabir",
+      "power": "+5%",
+      "instability": "-20%",
+      "resistance": "-12%"
+    },
+    {
+      "descKey": "item_DescMiningGadget_BoreMax",
+      "power": "+15%",
+      "instability": "+6%",
+      "resistance": "-18%"
+    }
+  ]
+}

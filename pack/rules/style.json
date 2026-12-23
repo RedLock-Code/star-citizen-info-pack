@@ -1,0 +1,19 @@
+{
+  // Star Citizen Building Blocks UI uses native EM tags, not HTML.
+  // EM1 = subtle emphasis
+  // EM2 = warning / notice emphasis  (unofficial titles, CrimeStat/Pyro warnings)
+  // EM3 = underline                  (DIRECT hauls)
+  // EM4 = blue highlight             (official titles, [REP + BP], headers, stat strips)
+  // EM5 = strong / alternate emphasis
+  // Swap any open/close pair below in one line if a different EM tag reads better in-game.
+  "blue_open": "<EM4>",
+  "blue_close": "</EM4>",
+  "underline_open": "<EM3>",
+  "underline_close": "</EM3>",
+  "warning_open": "<EM2>",
+  "warning_close": "</EM2>",
+  "em1_open": "<EM1>",
+  "em1_close": "</EM1>",
+  "em5_open": "<EM5>",
+  "em5_close": "</EM5>"
+}

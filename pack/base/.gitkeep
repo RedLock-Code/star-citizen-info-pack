@@ -1,0 +1,2 @@
+# Drop a fresh Star Citizen patch global.ini here as global.ini
+# Then run: python -m starlens build

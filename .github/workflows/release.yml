@@ -1,0 +1,75 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "8.0.x"
+
+      - name: Resolve version
+        id: version
+        shell: bash
+        run: |
+          TAG="${GITHUB_REF_NAME}"
+          VERSION="${TAG#v}"
+          echo "version=${VERSION}" >> "$GITHUB_OUTPUT"
+          echo "${VERSION}" > pack/VERSION
+
+      - name: Pack builder tests
+        shell: bash
+        run: PYTHONPATH=pack python -m unittest discover -s pack/tests -v
+
+      - name: Build pack
+        shell: bash
+        run: |
+          if [ -f pack/base/global.ini ]; then
+            python pack/build_pack.py --base pack/base/global.ini --sc-build "${SC_BUILD:-release}" --version "${{ steps.version.outputs.version }}"
+          else
+            echo "pack/base/global.ini not found; building from the sample fixture."
+            python pack/build_pack.py --base pack/fixtures/global.sample.ini --sc-build sample --version "${{ steps.version.outputs.version }}"
+          fi
+
+      - name: Installer core tests
+        run: dotnet test installer/tests/StarCitizenInfoPack.Core.Tests/StarCitizenInfoPack.Core.Tests.csproj -c Release --nologo
+
+      - name: Publish installer
+        run: >
+          dotnet publish installer/src/StarCitizenInfoPack.Installer/StarCitizenInfoPack.Installer.csproj
+          -c Release -r win-x64 --self-contained true
+          -p:PublishSingleFile=true
+          -p:IncludeNativeLibrariesForSelfExtract=true
+          -o dist/installer
+
+      - name: Stage release assets
+        shell: bash
+        run: |
+          mkdir -p dist/release
+          cp "dist/StarCitizenInfoPack-${{ steps.version.outputs.version }}.zip" dist/release/
+          cp dist/manifest.json dist/release/
+          cp dist/release-notes.md dist/release/
+          cp dist/installer/StarCitizenInfoPack-Installer.exe dist/release/StarCitizenInfoPack-Installer.exe
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            dist/release/StarCitizenInfoPack-${{ steps.version.outputs.version }}.zip
+            dist/release/manifest.json
+            dist/release/StarCitizenInfoPack-Installer.exe
+          body_path: dist/release-notes.md

@@ -1,0 +1,27 @@
+{
+  "magazines": [
+    { "key": "item_Namebehr_rifle_ballistic_01_mag", "weapon": "P4-AR" },
+    { "key": "item_Nameksar_rifle_energy_01_mag", "weapon": "FS-9" },
+    { "key": "item_Namebehr_pistol_ballistic_01_mag", "weapon": "P4-AR" }
+  ],
+  "armor": [
+    { "key": "item_Namecds_armor_heavy_core_01", "weight": "H", "capacity": 180 },
+    { "key": "item_Namecds_armor_medium_core_01", "weight": "M", "capacity": 120 },
+    { "key": "item_Namecds_armor_light_core_01", "weight": "L", "capacity": 80 }
+  ],
+  "backpacks": [
+    { "key": "item_Namecds_backpack_heavy_01", "weight": "H", "capacity": 180 },
+    { "key": "item_Namecds_backpack_light_01", "weight": "L", "capacity": 80 }
+  ],
+  "illegal": [
+    "items_commodities_slam",
+    "items_commodities_widow",
+    "items_commodities_maze"
+  ],
+  "multitool": [
+    { "key": "item_Namegrin_multitool_tractor", "name": "Tractorbeam" },
+    { "key": "item_Namegrin_multitool_mining", "name": "Mining" },
+    { "key": "item_Namegrin_multitool_salvage", "name": "Salvage" },
+    { "key": "item_Namegrin_multitool_medical", "name": "Medical" }
+  ]
+}

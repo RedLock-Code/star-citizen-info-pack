@@ -1,0 +1,119 @@
+{
+  "entries": [
+    {
+      "titleKey": "InfoPack_Journal_Ore_Title",
+      "bodyKey": "InfoPack_Journal_Ore_Body",
+      "title": "Ore Rarity & Mining Quick Guide",
+      "whereToMine": [
+        { "name": "Agricium", "rarity": "Uncommon", "locations": ["Daymar", "Yela", "Aberdeen"] },
+        { "name": "Bexalite", "rarity": "Rare", "locations": ["Aaron Halo", "Lyria", "Wala"] },
+        { "name": "Borase", "rarity": "Uncommon", "locations": ["Cellin", "Daymar", "Yela"] },
+        { "name": "Copper", "rarity": "Common", "locations": ["Daymar", "Cellin", "Aberdeen"] },
+        { "name": "Gold", "rarity": "Rare", "locations": ["Lyria", "Wala", "Pyro asteroids"] },
+        { "name": "Hephaestanite", "rarity": "Uncommon", "locations": ["Aberdeen", "Magda", "Arial"] },
+        { "name": "Laranite", "rarity": "Uncommon", "locations": ["Arial", "Magda", "Daymar"] },
+        { "name": "Quantanium", "rarity": "Legendary", "locations": ["Lyria", "Aberdeen", "Magda"] },
+        { "name": "Quartz", "rarity": "Common", "locations": ["Daymar", "Yela", "Cellin"] },
+        { "name": "Taranite", "rarity": "Rare", "locations": ["Aaron Halo", "Arial", "Pyro moons"] }
+      ],
+      "sections": [
+        {
+          "header": "MINING QUICK GUIDE",
+          "lines": [
+            "Scan first. Break only the rocks that pay.",
+            "Stay inside the green window. Spikes crack modules.",
+            "Raw ore is marked (Raw). Refine before you sell for better rates."
+          ]
+        }
+      ]
+    },
+    {
+      "titleKey": "InfoPack_Journal_Components_Title",
+      "bodyKey": "InfoPack_Journal_Components_Body",
+      "title": "Component Class & Grade Reference",
+      "sections": [
+        {
+          "header": "CLASS",
+          "lines": [
+            "Mil — military: tougher, often stealthier or harder hitting",
+            "Civ — civilian: balanced everyday fit",
+            "Ind — industrial: efficient haulers and miners",
+            "Stl — stealth: lower signature, lighter output",
+            "Cmp — competition: racing bias"
+          ]
+        },
+        {
+          "header": "GRADE",
+          "lines": [
+            "A — top shelf",
+            "B — strong daily pick",
+            "C — budget / stock",
+            "D — starter or worn"
+          ]
+        },
+        {
+          "header": "TAG FORMAT",
+          "lines": [
+            "Example: S1 · Mil-A · FR-66",
+            "Size, then class-grade, then model code when known."
+          ]
+        }
+      ]
+    },
+    {
+      "titleKey": "InfoPack_Journal_Blueprints_Title",
+      "bodyKey": "InfoPack_Journal_Blueprints_Body",
+      "title": "Blueprint Drop Index by Faction",
+      "sections": [
+        {
+          "header": "HOW TO READ CONTRACTS",
+          "lines": [
+            "[500 Rep + BP] — reputation and a blueprint",
+            "[50 Rep] — reputation only",
+            "[BP] — blueprint only",
+            "[BP*] — shared contract text; a drop is possible, not guaranteed",
+            "[Chain 2/5] — mission chain step, total known",
+            "[Chain #2] — mission chain step, total unknown",
+            "Blue titles — official contracts",
+            "EM2 titles — unofficial / unverified contracts"
+          ]
+        },
+        {
+          "header": "BOUNTY HUNTERS GUILD",
+          "lines": [
+            "HRT and up: FR-66 Shield, Fortitude, XL-1"
+          ]
+        },
+        {
+          "header": "COVALEX SHIPPING",
+          "lines": [
+            "Direct hauls: Arrester III rack, Omnisky IX"
+          ]
+        }
+      ]
+    },
+    {
+      "titleKey": "InfoPack_Journal_RefuelSalvage_Title",
+      "bodyKey": "InfoPack_Journal_RefuelSalvage_Body",
+      "title": "Quick Refueling & Salvage Tips",
+      "sections": [
+        {
+          "header": "REFUELING",
+          "lines": [
+            "Hydrogen is cheap at stations. Quantum fuel is the trip cost.",
+            "Top off before Pyro jumps. Pads are farther apart.",
+            "A full tank is cheaper than a rescue beacon."
+          ]
+        },
+        {
+          "header": "SALVAGE",
+          "lines": [
+            "Scrape hull first, then fracture for construction material.",
+            "Unmonitored claims can draw scavengers. Bring a friend or guns.",
+            "Sell refined material; raw salvage pays less."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+# Build outputs
+dist/
+**/bin/
+**/obj/
+**/TestResults/
+*.user
+*.suo
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Maintainer drop-in (real patch files stay local)
+pack/base/global.ini
+pack/base/*.ini
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vs/
+.idea/
+*.swp
